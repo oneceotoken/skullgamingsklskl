@@ -1,0 +1,1098 @@
+{
+  "version": "1.0",
+  "generator": "arbel-cinematic",
+  "mode": "cinematic",
+  "brandName": "skullgaming",
+  "tagline": "",
+  "style": "constellation",
+  "accent": "#60a5fa",
+  "bgColor": "#06080f",
+  "industry": "",
+  "nav": {
+    "logo": "skullgaming",
+    "links": []
+  },
+  "seo": {
+    "title": "",
+    "description": "",
+    "canonical": "",
+    "ogImage": "",
+    "favicon": "",
+    "index": true
+  },
+  "designTokens": {
+    "headingFont": "'Fraunces', Georgia, serif",
+    "bodyFont": "'Inter', system-ui, sans-serif",
+    "baseSize": 16,
+    "scale": 1.25,
+    "primary": "#2d3ae8",
+    "secondary": "#daa520",
+    "text": "#f0f0ff",
+    "textMuted": "#888888",
+    "bg": "#070a14",
+    "surface": "#0e1428",
+    "spaceUnit": 8,
+    "radius": 12
+  },
+  "scenes": [
+    {
+      "id": "scene-1776423048965-13yh",
+      "name": "Hero 1",
+      "template": "hero",
+      "duration": 100,
+      "pin": true,
+      "bgColor": "#a50303",
+      "bgImage": "assets/embed-9.gif",
+      "bg3dType": "",
+      "bg3dColor1": "#2d3ae8",
+      "bg3dColor2": "#daa520",
+      "bg3dIntensity": "7",
+      "bg3dSpeed": "fast",
+      "elements": [
+        {
+          "id": "hero-tag-13yh",
+          "tag": "span",
+          "text": "skullgaming#skl",
+          "style": {
+            "fontSize": "14px",
+            "letterSpacing": "0.35em",
+            "textTransform": "uppercase",
+            "color": "#f2f2f2",
+            "position": "absolute",
+            "top": "275px",
+            "left": "716.004px",
+            "transform": "translateX(-50%)",
+            "textAlign": "center",
+            "animation": "cne-hero-entrance 0.8s cubic-bezier(0.16,1,0.3,1) 0s both",
+            "width": "255px",
+            "height": "17px",
+            "fontWeight": "700",
+            "mixBlendMode": "lighten",
+            "backgroundImage": "url(assets/embed-10.jpg)",
+            "backgroundSize": "cover",
+            "backgroundPosition": "center",
+            "backdropFilter": "blur(20px)"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "y": [
+              60,
+              0
+            ],
+            "start": 0,
+            "end": 0.4,
+            "ease": "power2.out",
+            "_presetId": "fadeInUp"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "hero-title-13yh",
+          "tag": "h1",
+          "text": "Skull Gaming",
+          "style": {
+            "fontSize": "7vw",
+            "fontWeight": "800",
+            "color": "#1affc6",
+            "position": "absolute",
+            "top": "360px",
+            "left": "720.821px",
+            "transform": "translate(-50%,-50%)",
+            "textAlign": "center",
+            "width": "80%",
+            "letterSpacing": "-0.03em",
+            "lineHeight": "1.05",
+            "animation": "cne-hero-entrance 0.8s cubic-bezier(0.16,1,0.3,1) 0.12s both",
+            "textShadow": "0 0 60px #2d3ae880, 0 0 120px #2d3ae840, 0 4px 20px rgba(0,0,0,0.5)",
+            "boxShadow": "0 4px 16px rgba(0,0,0,0.4)",
+            "backdropFilter": "blur(40px)",
+            "backgroundImage": "url(assets/embed-11.jpg)",
+            "backgroundSize": "cover",
+            "backgroundPosition": "center",
+            "borderRadius": "50px"
+          },
+          "scroll": {
+            "opacity": [
+              1,
+              1,
+              0
+            ],
+            "y": [
+              0,
+              0,
+              -75
+            ],
+            "start": 0,
+            "end": 0.9
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "hero-sub-13yh",
+          "tag": "p",
+          "text": "Redefining the gaming world",
+          "style": {
+            "fontSize": "1.25rem",
+            "color": "rgba(255,255,255,0.85)",
+            "position": "absolute",
+            "top": "566px",
+            "left": "718px",
+            "transform": "translateX(-50%)",
+            "textAlign": "center",
+            "width": "646px",
+            "lineHeight": "1.7",
+            "fontWeight": "300",
+            "animation": "cne-hero-entrance 0.8s cubic-bezier(0.16,1,0.3,1) 0.24s both",
+            "textShadow": "0 0 30px #2d3ae840, 0 2px 10px rgba(0,0,0,0.4)",
+            "height": "34px",
+            "boxShadow": "0 0 30px rgba(108,92,231,0.4)"
+          },
+          "scroll": {
+            "opacity": [
+              1,
+              1,
+              0
+            ],
+            "y": [
+              0,
+              0,
+              -90
+            ],
+            "start": 0,
+            "end": 0.9
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "div-mo2ud3z5",
+          "tag": "div",
+          "text": "",
+          "style": {
+            "position": "absolute",
+            "top": "684px",
+            "left": "717.049px",
+            "transform": "rotateX(15deg) rotateY(-15deg)",
+            "width": "48px",
+            "height": "48px",
+            "lineHeight": "0",
+            "perspective": "1000px",
+            "transformStyle": "preserve-3d"
+          },
+          "scroll": {
+            "clipPath": [
+              "inset(0 0 100% 0)",
+              "inset(0 0 0% 0)"
+            ],
+            "start": 0,
+            "end": 0.5,
+            "ease": "power3.out",
+            "_presetId": "clipRevealDown"
+          },
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scene-1776423048966-8qp9",
+      "name": "Image Reveal 2",
+      "template": "imageReveal",
+      "duration": 100,
+      "pin": true,
+      "bgColor": "#070a14",
+      "bgImage": "",
+      "bg3dType": "",
+      "bg3dColor1": "",
+      "bg3dColor2": "",
+      "bg3dIntensity": "",
+      "bg3dSpeed": "",
+      "elements": [
+        {
+          "id": "imgr-tag-8qp9",
+          "tag": "span",
+          "text": "rANK",
+          "style": {
+            "fontSize": "0.75rem",
+            "letterSpacing": "0.2em",
+            "textTransform": "uppercase",
+            "color": "#2d3ae8aa",
+            "position": "absolute",
+            "top": "46px",
+            "left": "120px",
+            "width": "84px",
+            "height": "14px",
+            "fontWeight": "700"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "scale": [
+              0.3,
+              1.05,
+              0.95,
+              1
+            ],
+            "y": [
+              60,
+              -10,
+              5,
+              0
+            ],
+            "start": 0,
+            "end": 0.5,
+            "ease": "back.out(1.7)"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "imgr-frame-8qp9",
+          "tag": "div",
+          "text": "",
+          "style": {
+            "position": "absolute",
+            "top": "74px",
+            "left": "115.5px",
+            "width": "84%",
+            "height": "70%",
+            "borderRadius": "20px",
+            "background": "linear-gradient(135deg, #2d3ae84d, #daa52033)",
+            "overflow": "hidden",
+            "border": "1px solid #2d3ae818",
+            "backdropFilter": "blur(20px)",
+            "boxShadow": "0 20px 60px #2d3ae815",
+            "backgroundImage": "url(assets/embed-12.gif)",
+            "backgroundSize": "cover",
+            "backgroundPosition": "center"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "x": [
+              -80,
+              0
+            ],
+            "start": 0,
+            "end": 0.4,
+            "ease": "power2.out",
+            "_presetId": "fadeInLeft"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "imgr-title-8qp9",
+          "tag": "h2",
+          "text": "Radiant",
+          "style": {
+            "fontSize": "3.5vw",
+            "fontWeight": "700",
+            "color": "#27ff0a",
+            "position": "absolute",
+            "bottom": "auto",
+            "left": "122.723px",
+            "top": "661.286px",
+            "width": "187px",
+            "height": "61px"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "skewX": [
+              0,
+              -12.5,
+              6.25,
+              -3.1,
+              1.5,
+              0
+            ],
+            "skewY": [
+              0,
+              -12.5,
+              6.25,
+              -3.1,
+              1.5,
+              0
+            ],
+            "start": 0.07,
+            "end": 0.5700000000000001,
+            "ease": "power1.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "imgr-cat-8qp9",
+          "tag": "span",
+          "text": "Playing Since — 2024",
+          "style": {
+            "fontSize": "0.8rem",
+            "letterSpacing": "0.15em",
+            "textTransform": "uppercase",
+            "color": "#fedf16",
+            "position": "absolute",
+            "bottom": "auto",
+            "left": "163.723px",
+            "top": "738px",
+            "width": "292px",
+            "height": "15px",
+            "fontWeight": "700"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1.3,
+              1,
+              1.3,
+              1
+            ],
+            "start": 0.10500000000000001,
+            "end": 0.605,
+            "ease": "power1.inOut"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scene-1776423048966-yb6t",
+      "name": "Feature Grid 3",
+      "template": "featureGrid",
+      "duration": 100,
+      "pin": true,
+      "bgColor": "#070a14",
+      "bgImage": "assets/embed-13.jpg",
+      "bg3dType": "",
+      "bg3dColor1": "",
+      "bg3dColor2": "",
+      "bg3dIntensity": "",
+      "bg3dSpeed": "",
+      "elements": [
+        {
+          "id": "fg-title-yb6t",
+          "tag": "h2",
+          "text": "Play Like Me?",
+          "style": {
+            "fontSize": "3vw",
+            "fontWeight": "700",
+            "color": "#ffffff",
+            "position": "absolute",
+            "top": "65px",
+            "left": "718px",
+            "transform": "translateX(-50%)",
+            "textAlign": "center",
+            "width": "287px",
+            "height": "52px"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "blur": [
+              20,
+              0
+            ],
+            "start": 0,
+            "end": 0.4,
+            "ease": "power2.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "fg-card1-yb6t",
+          "tag": "div",
+          "text": "Strategy",
+          "style": {
+            "position": "absolute",
+            "top": "203px",
+            "left": "72px",
+            "width": "402px",
+            "height": "318px",
+            "borderRadius": "16px",
+            "background": "rgba(255,255,255,0.03)",
+            "border": "1px solid #2d3ae822",
+            "backdropFilter": "blur(20px)",
+            "boxShadow": "0 8px 32px rgba(0,0,0,0.3), inset 0 1px 0 #2d3ae810"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "rotateX": [
+              180,
+              0
+            ],
+            "start": 0.035,
+            "end": 0.535,
+            "ease": "power3.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "fg-c1-title-yb6t",
+          "tag": "h3",
+          "text": "Thought Process",
+          "style": {
+            "fontSize": "1.4rem",
+            "fontWeight": "600",
+            "color": "#e8d82c",
+            "position": "absolute",
+            "top": "259px",
+            "left": "115px",
+            "width": "316px",
+            "height": "27px"
+          },
+          "scroll": {
+            "clipPath": [
+              "inset(0 100% 0 0)",
+              "inset(0 0% 0 0)"
+            ],
+            "opacity": [
+              0.5,
+              1
+            ],
+            "scale": [
+              0.95,
+              1
+            ],
+            "start": 0.07,
+            "end": 0.6699999999999999,
+            "ease": "expo.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "fg-card2-yb6t",
+          "tag": "div",
+          "text": "Aim",
+          "style": {
+            "position": "absolute",
+            "top": "203px",
+            "left": "517px",
+            "width": "402px",
+            "height": "181px",
+            "borderRadius": "16px",
+            "background": "rgba(255,255,255,0.03)",
+            "border": "1px solid #2d3ae822",
+            "backdropFilter": "blur(20px)",
+            "boxShadow": "0 8px 32px rgba(0,0,0,0.3), inset 0 1px 0 #2d3ae810"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "scale": [
+              0.8,
+              1
+            ],
+            "y": [
+              40,
+              0
+            ],
+            "start": 0.14,
+            "end": 0.54,
+            "ease": "power3.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "fg-c2-title-yb6t",
+          "tag": "h3",
+          "text": "Practice ",
+          "style": {
+            "fontSize": "1.4rem",
+            "fontWeight": "600",
+            "color": "#9ce82c",
+            "position": "absolute",
+            "top": "259px",
+            "left": "559px",
+            "width": "316px",
+            "height": "27px"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "blur": [
+              20,
+              0
+            ],
+            "start": 0.17500000000000002,
+            "end": 0.5750000000000001,
+            "ease": "power2.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "fg-c2-desc-yb6t",
+          "tag": "p",
+          "text": "Sharpen Your Aim",
+          "style": {
+            "fontSize": "0.9rem",
+            "color": "#36355f",
+            "position": "absolute",
+            "top": "324px",
+            "left": "559px",
+            "width": "316px",
+            "lineHeight": "1.6",
+            "height": "23px",
+            "fontWeight": "700"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "rotateX": [
+              180,
+              0
+            ],
+            "start": 0.21000000000000002,
+            "end": 0.71,
+            "ease": "power3.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "fg-card3-yb6t",
+          "tag": "div",
+          "text": "Development",
+          "style": {
+            "position": "absolute",
+            "top": "203px",
+            "left": "961px",
+            "width": "402px",
+            "height": "312px",
+            "borderRadius": "16px",
+            "background": "rgba(255,255,255,0.03)",
+            "border": "1px solid #2d3ae822",
+            "backdropFilter": "blur(20px)",
+            "boxShadow": "0 8px 32px rgba(0,0,0,0.3), inset 0 1px 0 #2d3ae810"
+          },
+          "scroll": {
+            "clipPath": [
+              "inset(0 100% 0 0)",
+              "inset(0 0% 0 0)"
+            ],
+            "opacity": [
+              0.5,
+              1
+            ],
+            "scale": [
+              0.95,
+              1
+            ],
+            "start": 0.24500000000000002,
+            "end": 0.845,
+            "ease": "expo.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "fg-c3-title-yb6t",
+          "tag": "h3",
+          "text": "Train",
+          "style": {
+            "fontSize": "1.4rem",
+            "fontWeight": "600",
+            "color": "#2ce8c2",
+            "position": "absolute",
+            "top": "259px",
+            "left": "1004px",
+            "width": "316px",
+            "height": "27px"
+          },
+          "scroll": {
+            "clipPath": [
+              "inset(0 100% 0 0)",
+              "inset(0 0% 0 0)"
+            ],
+            "start": 0.28,
+            "end": 0.78,
+            "ease": "power3.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "fg-c3-desc-yb6t",
+          "tag": "p",
+          "text": "Sharpen your mechanics and level up your gameplay — drill the fundamentals until every move becomes second nature.",
+          "style": {
+            "fontSize": "0.9rem",
+            "color": "#c7fe62",
+            "position": "absolute",
+            "top": "324px",
+            "left": "1004px",
+            "width": "316px",
+            "lineHeight": "1.6",
+            "height": "69px",
+            "fontWeight": "700"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "scale": [
+              0.8,
+              1
+            ],
+            "y": [
+              40,
+              0
+            ],
+            "start": 0.31500000000000006,
+            "end": 0.7150000000000001,
+            "ease": "power3.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "p-mo2ux2v40",
+          "tag": "p",
+          "text": "Think before you play",
+          "style": {
+            "fontSize": "0.9rem",
+            "color": "#ffffff",
+            "position": "absolute",
+            "top": "324px",
+            "left": "115.5px",
+            "width": "316px",
+            "lineHeight": "1.6",
+            "height": "23px",
+            "fontWeight": "700"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "rotateX": [
+              180,
+              0
+            ],
+            "start": 0.21000000000000002,
+            "end": 0.71,
+            "ease": "power3.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scene-1776423048966-tgrp",
+      "name": "Big Text 4",
+      "template": "bigText",
+      "duration": 100,
+      "pin": true,
+      "bgColor": "#070a14",
+      "bgImage": "",
+      "bg3dType": "starfield",
+      "bg3dColor1": "#2d3ae8",
+      "bg3dColor2": "#daa520",
+      "bg3dIntensity": "6",
+      "bg3dSpeed": "medium",
+      "elements": [
+        {
+          "id": "bt-word1-tgrp",
+          "tag": "h1",
+          "text": "THINK",
+          "style": {
+            "fontSize": "14vw",
+            "fontWeight": "900",
+            "color": "#ffffff",
+            "position": "absolute",
+            "top": "12%",
+            "left": "8%",
+            "opacity": "0.06",
+            "letterSpacing": "-0.05em"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "blur": [
+              20,
+              0
+            ],
+            "start": 0,
+            "end": 0.4,
+            "ease": "power2.out"
+          },
+          "splitText": false,
+          "parallax": 0.7237568879362895,
+          "visible": true
+        },
+        {
+          "id": "bt-word2-tgrp",
+          "tag": "h1",
+          "text": "Aim",
+          "style": {
+            "fontSize": "14vw",
+            "fontWeight": "900",
+            "color": "#ffffff",
+            "position": "absolute",
+            "top": "300px",
+            "right": "auto",
+            "opacity": "0.06",
+            "letterSpacing": "-0.05em",
+            "textAlign": "right",
+            "width": "1148px",
+            "height": "244px",
+            "left": "222.603px"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "rotateX": [
+              180,
+              0
+            ],
+            "start": 0.035,
+            "end": 0.535,
+            "ease": "power3.out"
+          },
+          "splitText": false,
+          "parallax": 0.7307560852670549,
+          "visible": true
+        },
+        {
+          "id": "bt-word3-tgrp",
+          "tag": "h1",
+          "text": "WIN",
+          "style": {
+            "fontSize": "14vw",
+            "fontWeight": "900",
+            "color": "#ffffff",
+            "position": "absolute",
+            "top": "470px",
+            "left": "115px",
+            "opacity": "0.06",
+            "letterSpacing": "-0.05em",
+            "width": "475px",
+            "height": "244px"
+          },
+          "scroll": {
+            "clipPath": [
+              "inset(0 100% 0 0)",
+              "inset(0 0% 0 0)"
+            ],
+            "opacity": [
+              0.5,
+              1
+            ],
+            "scale": [
+              0.95,
+              1
+            ],
+            "start": 0.07,
+            "end": 0.6699999999999999,
+            "ease": "expo.out"
+          },
+          "splitText": false,
+          "parallax": 0.899210108137316,
+          "visible": true
+        },
+        {
+          "id": "bt-overlay-tgrp",
+          "tag": "h2",
+          "text": "REPEAT",
+          "style": {
+            "fontSize": "2.5vw",
+            "fontWeight": "400",
+            "color": "#ffffff",
+            "position": "absolute",
+            "top": "734px",
+            "left": "1145px",
+            "transform": "translate(-50%,-50%)",
+            "textAlign": "center",
+            "zIndex": "2",
+            "letterSpacing": "-0.01em",
+            "textShadow": "0 2px 20px rgba(0,0,0,0.4)",
+            "width": "234px",
+            "height": "43px"
+          },
+          "scroll": {
+            "clipPath": [
+              "inset(0 100% 0 0)",
+              "inset(0 0% 0 0)"
+            ],
+            "start": 0.10500000000000001,
+            "end": 0.605,
+            "ease": "power3.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scene-1776423048966-4wni",
+      "name": "Card Stack 5",
+      "template": "cardStack",
+      "duration": 100,
+      "pin": true,
+      "bgColor": "#070a14",
+      "bgImage": "assets/embed-14.gif",
+      "bg3dType": "mesh-gradient",
+      "bg3dColor1": "#2d3ae8",
+      "bg3dColor2": "#daa520",
+      "bg3dIntensity": "7",
+      "bg3dSpeed": "medium",
+      "elements": [
+        {
+          "id": "cs-card1-4wni",
+          "tag": "div",
+          "text": "Build",
+          "style": {
+            "position": "absolute",
+            "top": "15%",
+            "left": "25%",
+            "width": "50%",
+            "height": "60%",
+            "borderRadius": "20px",
+            "background": "linear-gradient(180deg, #2d3ae826, rgba(0,0,0,0.3))",
+            "border": "1px solid #2d3ae822",
+            "backdropFilter": "blur(20px)",
+            "zIndex": "3",
+            "boxShadow": "0 12px 40px rgba(0,0,0,0.4), inset 0 1px 0 #2d3ae815",
+            "backgroundImage": "url(assets/embed-15.gif)",
+            "backgroundSize": "cover",
+            "backgroundPosition": "center"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "rotateX": [
+              30,
+              0
+            ],
+            "rotateY": [
+              -30,
+              0
+            ],
+            "y": [
+              60,
+              0
+            ],
+            "start": 0.07,
+            "end": 0.5700000000000001,
+            "ease": "power3.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "cs-title-4wni",
+          "tag": "h2",
+          "text": "The Journey",
+          "style": {
+            "fontSize": "2rem",
+            "fontWeight": "600",
+            "color": "#ffffff",
+            "position": "absolute",
+            "top": "25%",
+            "left": "50%",
+            "transform": "translateX(-50%)",
+            "textAlign": "center",
+            "zIndex": "4",
+            "textShadow": "0 2px 20px rgba(0,0,0,0.4)"
+          },
+          "scroll": {
+            "clipPath": [
+              "inset(100% 0 0 0)",
+              "inset(0% 0 0 0)"
+            ],
+            "start": 0.10500000000000001,
+            "end": 0.605,
+            "ease": "power3.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "cs-desc-4wni",
+          "tag": "p",
+          "text": "skullgaming#skl",
+          "style": {
+            "fontSize": "1rem",
+            "color": "rgba(255,255,255,0.5)",
+            "position": "absolute",
+            "top": "284px",
+            "left": "718px",
+            "transform": "translateX(-50%)",
+            "textAlign": "center",
+            "zIndex": "4",
+            "width": "574px",
+            "height": "19px"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "y": [
+              60,
+              0
+            ],
+            "start": 0,
+            "end": 0.4,
+            "ease": "power2.out",
+            "_presetId": "fadeInUp"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scene-1776423048966-licc",
+      "name": "Call to Action 6",
+      "template": "ctaSection",
+      "duration": 100,
+      "pin": true,
+      "bgColor": "#070a14",
+      "bgImage": "assets/embed-16.gif",
+      "bg3dType": "",
+      "bg3dColor1": "#2d3ae8",
+      "bg3dColor2": "#daa520",
+      "bg3dIntensity": "5",
+      "bg3dSpeed": "medium",
+      "elements": [
+        {
+          "id": "cta-heading-licc",
+          "tag": "h2",
+          "text": "Start Today",
+          "style": {
+            "fontSize": "4.5vw",
+            "fontWeight": "700",
+            "color": "#ffffff",
+            "position": "absolute",
+            "top": "30%",
+            "left": "50%",
+            "transform": "translate(-50%,-50%)",
+            "textAlign": "center",
+            "width": "80%",
+            "letterSpacing": "-0.03em",
+            "textShadow": "0 0 40px #2d3ae840, 0 0 80px #2d3ae820"
+          },
+          "scroll": {
+            "clipPath": [
+              "inset(0 100% 0 0)",
+              "inset(0 0% 0 0)"
+            ],
+            "opacity": [
+              0.5,
+              1
+            ],
+            "scale": [
+              0.95,
+              1
+            ],
+            "start": 0,
+            "end": 0.6,
+            "ease": "expo.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        },
+        {
+          "id": "cta-sub-licc",
+          "tag": "p",
+          "text": "Transform your vision into reality.",
+          "style": {
+            "fontSize": "26px",
+            "color": "#ebc505",
+            "position": "absolute",
+            "top": "403px",
+            "left": "1041.99px",
+            "transform": "translateX(-50%)",
+            "textAlign": "center",
+            "width": "717px",
+            "fontWeight": "700",
+            "textShadow": "0 0 20px #2d3ae815",
+            "height": "36px",
+            "boxShadow": "0 0 30px rgba(16,185,129,0.4)"
+          },
+          "scroll": {
+            "opacity": [
+              0,
+              1
+            ],
+            "blur": [
+              15,
+              0
+            ],
+            "y": [
+              40,
+              0
+            ],
+            "start": 0.035,
+            "end": 0.43500000000000005,
+            "ease": "power2.out"
+          },
+          "splitText": false,
+          "parallax": 1,
+          "visible": true
+        }
+      ]
+    }
+  ]
+}
